@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Sugeesh 👋
 
-<!--
-**sugeeshkumar/sugeeshkumar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Java Backend Developer
 
-Here are some ideas to get you started:
+## Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Java
+- Spring Boot
+- REST APIs
+- PostgreSQL
+- MySQL
+- Git & GitHub
+
+## Projects
+
+### Hospital Management System
+Appointment booking and doctor scheduling system.
+
+### Movie Booking System
+Backend and frontend application for movie ticket booking.
+
+## Currently Learning
+
+- Microservices
+- Docker
+- AWS
+- React
+
+## Contact
+
+Email: sugeesh.murali@gmail.com
